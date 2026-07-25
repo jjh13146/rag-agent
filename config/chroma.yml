@@ -1,0 +1,11 @@
+collection_name : agent
+persist_directory : chroma_db
+data_path : data
+md5_hex_store : md5.txt
+allow_knowledge_file_type : ["txt","pdf"]
+
+chunk_size: 500    # 200 → 500，保证语义完整性
+chunk_overlap: 50  # 20 → 50，避免边界信息丢失
+k: 5 
+separators : ["\n\n","。",".","?","？","!"," ",""]
+
